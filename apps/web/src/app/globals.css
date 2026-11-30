@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import "driver.js/dist/driver.css";
+
+@theme {
+  --color-brand-50: #eef4ff;
+  --color-brand-100: #dbe6fe;
+  --color-brand-500: #3b6cf6;
+  --color-brand-600: #2753e3;
+  --color-brand-700: #1f43bf;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+/* driver.js popover tweaks to match the app */
+.driver-popover {
+  @apply rounded-xl shadow-xl;
+}
+.driver-popover-title {
+  @apply text-base font-semibold;
+}
+
+/* Indeterminate progress bar (scoring / searching / applying) */
+@keyframes aa-indeterminate {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(250%); }
+}
+.aa-progress-indeterminate {
+  animation: aa-indeterminate 1.3s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .aa-progress-indeterminate { animation: none; transform: none; width: 100%; opacity: 0.5; }
+}

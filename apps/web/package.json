@@ -1,0 +1,33 @@
+{
+  "name": "@autoapply/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@autoapply/db": "workspace:*",
+    "@node-rs/argon2": "^2.2.2",
+    "@tanstack/react-table": "8.21.3",
+    "driver.js": "^1.10.2",
+    "next": "16.4.5",
+    "pg-boss": "^12.38.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1",
+    "unpdf": "^2.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.6",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "6.0.3"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "autoapply",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --parallel --filter @autoapply/web --filter @autoapply/worker dev",
+    "dev:web": "pnpm --filter @autoapply/web dev",
+    "dev:worker": "pnpm --filter @autoapply/worker dev",
+    "db:up": "docker compose up -d postgres",
+    "db:push": "pnpm --filter @autoapply/db push",
+    "db:generate": "pnpm --filter @autoapply/db generate",
+    "db:migrate": "pnpm --filter @autoapply/db migrate",
+    "typecheck": "pnpm -r typecheck",
+    "build": "pnpm --filter @autoapply/web build"
+  },
+  "packageManager": "pnpm@11.21.0"
+}
